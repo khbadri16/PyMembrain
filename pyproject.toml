@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PyMembrain"
+version = "0.1.0"
+description = "Nondeterministic membrane-computing (P systems) simulator with automatic Python/SQLite rule routing and optional process-based parallelism."
+readme = "README.md"
+license = { text = "GNU General Public License v3.0" }
+authors = [
+    { name = "Bader Eddine Khelfat", email = "Kh.badri16@gmail.com" },
+]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["membrane-computing", "p-systems", "simulation", "nondeterministic", "sqlite", "natural-computing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+]
+
+[project.urls]
+Homepage = "https://pymembrain.netlify.app/"
+Repository = "https://github.com/khbadri16/PyMembrain"
+
+[tool.setuptools]
+packages = ["pymembrain"]
